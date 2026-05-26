@@ -1,0 +1,11 @@
+{
+  "graph_dir": "agents",
+  "dependencies": ["requirements.txt"],
+  "python_version": "3.11",
+  "env_file": ".env",
+  "graphs": {
+    "defi_orchestrator": {
+      "entry": "orchestrator:app"
+    }
+  }
+}

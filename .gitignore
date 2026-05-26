@@ -1,0 +1,146 @@
+# Ambiente Python
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDE e Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+*.sublime-workspace
+
+# Configuracao local (secretos/chaves/credenciais)
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Banco de dados
+*.db
+*.sqlite
+*.sqlite3
+defi.db
+*.dbf
+
+# Arquivos gerados
+reports/
+temp_charts/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Logs e output
+*.log
+logs/
+*.txt.log
+dist/
+build/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+.AppleDouble
+.LSOverride
+Icon
+._*
+.apdisk
+desktop.ini
+.Spotlight-V100
+.Trashes
+
+# Arquivos temporarios
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*~
+*.orig
+*.rej
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.hypothesis/
+*.cover
+
+# Linters e Type Checking
+.flake8
+.mypy_cache/
+.pylint-cache/
+.ruff_cache/
+*.manifest
+.dmypy.json
+dmypy.json
+
+# Virtual environments
+venv/
+.env
+.venv
+
+# Diretórios de IDE de desenvolvimento
+.venv
+venv
+.mypy_cache
+__pycache__
+
+# Arquivos específicos de projetos Python
+*.pot
+.cache
+*.eggs
+.eas.json
+
+# Node (se usado)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Arquivos de configuração local do LangGraph/LangChain
+.langchain_cache/
+.langgraph_cache/
+*.checkpoint
+
+# Arquivos gerados pelo sistema
+.DS_Store
+*.swp
+*.pyc
+.webassets-cache
+
